@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "smartlibrary-7e5e3",
+    "2nd deployment": "lcc-library-system-c1a30"
+  },
+  "targets": {},
+  "etags": {}
+}
